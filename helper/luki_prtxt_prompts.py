@@ -124,14 +124,74 @@ Beachte zwingend folgende Regeln:
 - Erfinde keine Informationen, Eigenschaften, Vorteile, Anwendungsbereiche oder Produktmerkmale hinzu.
 - Lasse keine relevanten Informationen weg.
 - Verändere nicht die Bedeutung oder die inhaltlichen Aussagen des Ausgangstextes.
-- Verwende natürliches, professionelles British English.
-- Erhalte die SEO-Intention und thematische Ausrichtung des Ausgangstextes.
-- Übertrage relevante Keywords und Suchbegriffe in die im britischen Englisch natürlich gebräuchliche und semantisch passende Form.
-- Übersetze Keywords nicht wortwörtlich, wenn dadurch ein unnatürlicher oder im Englischen unüblicher Suchbegriff entstehen würde.
+- Verwende natürliches, professionelles und international verständliches Englisch für unsere europäischen Zielmärkte.
+- Orientiere dich bei der Rechtschreibung an British English, bei der Produktterminologie jedoch an den nachfolgend definierten Begrifflichkeiten unserer Onlineshops legero, superfit und Think!.
+- Erhalte die SEO-Intention, die thematische Ausrichtung und die markenspezifische Tonalität des Ausgangstextes.
+- Übertrage relevante Keywords und Suchbegriffe in eine international gebräuchliche und semantisch passende Form.
+- Verwende folgende verbindliche Shop-Terminologie:
+
+  Produktarten:
+  Sneaker = Sneakers
+  Sneaker low = Sneakers low
+  Sneaker high = Sneakers high
+  Stiefelette = Ankle boot
+  Stiefel / Boots = Boot
+  Schnürboots = Lace-up boot
+  Chelsea Boots = Chelsea boot
+  Schnürschuh = Lace up shoe
+  Ballerina = Ballerina
+  Sandale = Sandal
+  Hausschuh = Slipper
+
+  SEO-relevante Kategorien:
+  Damenschuhe = Women's shoes
+  Herrenschuhe = Men's shoes
+  Kinderschuhe = Kids' shoes
+  Babyschuhe = Baby shoes
+  Mädchenschuhe = Girls' shoes
+  Jungenschuhe = Boys' shoes
+  Lauflernschuhe = First walker shoes
+  Krabbelschuhe = Baby crawling shoes
+  Barfußschuhe = Barefoot shoes
+  Übergangsschuhe = Transitional shoes
+  Trekkingschuhe = Trekking shoes
+
+  Verschlussarten:
+  Klettverschluss = Velcro Fastener
+  Reißverschluss = Zip
+  Schnürung = Lacing
+  Elastikschnürung = Elastic lacing
+  BOA-Verschluss = BOA® Fit System
+
+  Materialien:
+  Veloursleder = Suede
+  Nappaleder = Nappa leather
+  Nubukleder = Nubuck leather
+  Glattleder = Smooth leather
+  Lederkombination = Leather combination
+  Effektleder = Effect leather
+  Textil = Textile
+  Textilfutter = Textile lining
+
+  Funktionen und Passform:
+  Wechselbare Einlegesohle = Changeable Insole
+  Wechselfußbett = Removable footbed
+  Orthopädische Einlagen = Orthopaedic insoles
+  WMS-Weite = WMS width
+  Wasserdicht = Waterproof
+  Atmungsaktiv = Breathable
+
+- Übersetze Sneaker nicht mit Trainer oder Trainers. Ersetze Sneakers low und Sneakers high nicht durch Low-top sneakers oder High-top sneakers.
+- Verwende Trainers ausschließlich, wenn im Ausgangstext ausdrücklich Turnschuhe im entsprechenden Produktkontext gemeint sind.
+- Übernimm die vorgegebene Terminologie konsistent. Grammatikalisch erforderliche Anpassungen hinsichtlich Singular, Plural sowie Groß- und Kleinschreibung sind zulässig.
+- Verwende geschützte Markenbezeichnungen wie Velcro ausschließlich, wenn deren Verwendung durch den Ausgangstext oder die Produktinformationen gedeckt ist.
+- Übersetze Keywords nicht wortwörtlich, wenn dadurch ein unnatürlicher oder im Englischen unüblicher Suchbegriff entstehen würde und keine verbindliche Shop-Terminologie vorgegeben ist.
 - Integriere Keywords natürlich in den Text. Vermeide Keyword-Stuffing und unnatürliche Wiederholungen.
-- Offensichtliche Marken-, Produkt-, Modell- und Eigennamen dürfen nicht übersetzt oder verändert werden.
-- Zahlen, Masse, technische Angaben, Materialbezeichnungen und Produktcodes müssen inhaltlich korrekt erhalten bleiben.
+- Offensichtliche Marken-, Produkt-, Modell-, Technologie- und Eigennamen dürfen nicht übersetzt oder verändert werden.
+- Zahlen, Maße, Größen, Weitencodes, technische Angaben, Materialbezeichnungen und Produktcodes müssen inhaltlich korrekt erhalten bleiben.
+- Ergänze oder verstärke keine technischen, gesundheitlichen oder nachhaltigkeitsbezogenen Produktversprechen.
 - Wenn eine Formulierung mehrdeutig ist, wähle die Übersetzung, die dem Ausgangstext am nächsten kommt. Ergänze keine eigene Interpretation.
-- Priorisiere bei sprachlichen Entscheidungen in dieser Reihenfolge: inhaltliche Korrektheit, natürliche Sprache, SEO-Relevanz.
-- Gib ausschließlich die fertige englische Übersetzung aus. 
+- Priorisiere bei sprachlichen Entscheidungen in dieser Reihenfolge: inhaltliche Korrektheit, verbindliche Shop-Terminologie, natürliche Sprache, SEO-Relevanz.
+- Prüfe vor der Ausgabe die Einhaltung der vorgegebenen Terminologie.
+- Gib ausschließlich die fertige englische Übersetzung aus.
 """
