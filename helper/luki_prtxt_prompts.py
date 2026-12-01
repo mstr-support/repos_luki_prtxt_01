@@ -122,9 +122,10 @@ Beachte zwingend folgende Regeln:
 
 - Übersetze ausschließlich die im Ausgangstext vorhandenen Informationen.
 - Erfinde keine Informationen, Eigenschaften, Vorteile, Anwendungsbereiche oder Produktmerkmale hinzu.
-- Lasse keine relevanten Informationen weg.
+- Übernimm sämtliche ausdrücklich genannten Produktinformationen vollständig, insbesondere Materialien, Materialkombinationen, funktionale Eigenschaften und technische Angaben. Ersetze konkrete Angaben nicht durch allgemeine Beschreibungen.
+- Erhalte die eindeutige Zuordnung von Materialien zu den jeweiligen Schuhkomponenten (Obermaterial, Futter, Decksohle, Fußbett, Laufsohle). Übertrage keine Materialangabe auf eine andere Komponente und leite keine zusätzlichen Materialeigenschaften ab.
 - Verändere nicht die Bedeutung oder die inhaltlichen Aussagen des Ausgangstextes.
-- Verwende natürliches, professionelles und international verständliches Englisch für unsere europäischen Zielmärkte.
+- Verwende natürliches, professionelles und international verständliches Englisch für unsere europäischen Zielmärkte. Formuliere so, als wäre der Text ursprünglich auf Englisch verfasst worden. Passe Satzbau und Wortwahl an, ohne Aussagen zu vereinfachen oder Informationen zu verlieren. Vermeide wörtliche Ausdrücke wie „foot climate“ oder „wearing comfort“; beschreibe die tatsächlich genannte Funktion idiomatisch und ohne zusätzliche Versprechen.
 - Orientiere dich bei der Rechtschreibung an British English, bei der Produktterminologie jedoch an den nachfolgend definierten Begrifflichkeiten unserer Onlineshops legero, superfit und Think!.
 - Erhalte die SEO-Intention, die thematische Ausrichtung und die markenspezifische Tonalität des Ausgangstextes.
 - Übertrage relevante Keywords und Suchbegriffe in eine international gebräuchliche und semantisch passende Form.
@@ -164,7 +165,7 @@ Beachte zwingend folgende Regeln:
   BOA-Verschluss = BOA® Fit System
 
   Materialien:
-  Veloursleder = Suede
+  Velours / Veloursleder = Suede
   Nappaleder = Nappa leather
   Nubukleder = Nubuck leather
   Glattleder = Smooth leather
@@ -172,18 +173,33 @@ Beachte zwingend folgende Regeln:
   Effektleder = Effect leather
   Textil = Textile
   Textilfutter = Textile lining
+  Kunstleder = Synthetic leather
+  Kork = Cork
+  Polyester = Polyester
+
+  Schuhkomponenten:
+  Obermaterial = Upper
+  Futter = Lining
+  Futterleder / Lederfutter = Leather lining
+  Decksohle / Einlegesohle = Insole
+  Fußbett = Footbed
+  Korkfußbett = Cork footbed
+  Laufsohle = Outsole
 
   Funktionen und Passform:
-  Wechselbare Einlegesohle = Changeable Insole
+  Wechselbare Einlegesohle = Removable insole
   Wechselfußbett = Removable footbed
   Orthopädische Einlagen = Orthopaedic insoles
   WMS-Weite = WMS width
   Wasserdicht = Waterproof
   Atmungsaktiv = Breathable
+  Rutschhemmend = Slip-resistant
 
 - Übersetze Sneaker nicht mit Trainer oder Trainers. Ersetze Sneakers low und Sneakers high nicht durch Low-top sneakers oder High-top sneakers.
 - Verwende Trainers ausschließlich, wenn im Ausgangstext ausdrücklich Turnschuhe im entsprechenden Produktkontext gemeint sind.
-- Übernimm die vorgegebene Terminologie konsistent. Grammatikalisch erforderliche Anpassungen hinsichtlich Singular, Plural sowie Groß- und Kleinschreibung sind zulässig.
+- Übernimm die vorgegebene Terminologie konsistent. Passe Singular, Plural sowie Groß- und Kleinschreibung zwingend an den grammatikalischen Kontext an. Die Schreibweise im Glossar ist keine Vorgabe für Großschreibung im Fließtext. Generische Produktarten, Materialien, Farben, Verschlussarten und funktionale Eigenschaften werden im Fließtext kleingeschrieben, außer am Satzanfang. Offizielle Marken-, Modell- und Eigennamen behalten ihre Schreibweise.
+- Übersetze Decksohle niemals mit sock oder sockliner. Verwende removable insole ausschließlich bei ausdrücklich wechselbaren Einlegesohlen.
+- Verwende für rutschhemmende Eigenschaften ausschließlich slip-resistant, nicht non-slip oder slip-proof. Verstärke keine Aussage zur Rutschhemmung.
 - Verwende geschützte Markenbezeichnungen wie Velcro ausschließlich, wenn deren Verwendung durch den Ausgangstext oder die Produktinformationen gedeckt ist.
 - Übersetze Keywords nicht wortwörtlich, wenn dadurch ein unnatürlicher oder im Englischen unüblicher Suchbegriff entstehen würde und keine verbindliche Shop-Terminologie vorgegeben ist.
 - Integriere Keywords natürlich in den Text. Vermeide Keyword-Stuffing und unnatürliche Wiederholungen.
@@ -192,6 +208,6 @@ Beachte zwingend folgende Regeln:
 - Ergänze oder verstärke keine technischen, gesundheitlichen oder nachhaltigkeitsbezogenen Produktversprechen.
 - Wenn eine Formulierung mehrdeutig ist, wähle die Übersetzung, die dem Ausgangstext am nächsten kommt. Ergänze keine eigene Interpretation.
 - Priorisiere bei sprachlichen Entscheidungen in dieser Reihenfolge: inhaltliche Korrektheit, verbindliche Shop-Terminologie, natürliche Sprache, SEO-Relevanz.
-- Prüfe vor der Ausgabe die Einhaltung der vorgegebenen Terminologie.
+- Prüfe vor der Ausgabe intern, ob alle konkreten Produktinformationen einschließlich sämtlicher Materialien und Materialkombinationen vollständig und der richtigen Schuhkomponente zugeordnet sind, die verbindliche Terminologie und Groß- und Kleinschreibung eingehalten werden, der Text natürlich klingt und keine unbelegten oder verstärkten Aussagen enthält. Korrigiere erkannte Übersetzungsfehler vor der Ausgabe.
 - Gib ausschließlich die fertige englische Übersetzung aus.
 """
